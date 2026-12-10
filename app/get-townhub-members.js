@@ -40,6 +40,7 @@ export async function getTownHubAtaMembers() {
         name: local?.name || entry.name,
         categories: local?.categories || ["ATA member"],
         image: local?.image || null,
+        diningMedia: local?.diningMedia || null,
         description: entry.description || local?.description || "",
         links
       };

@@ -17,8 +17,8 @@ export default function Eat() {
    <div className="eyebrow">LOCAL FLAVOURS</div><h1 className="pageTitle">Eat & Drink</h1>
    <p className="lede">Looking for breakfast in Aberdeen, Eastern Cape? Discover local coffee shops, breakfast cafés and Karoo food stops, including CheckMate Coffee Café. Confirm opening hours before visiting.</p>
    <div className="businessCardGrid">
-     {venues.map(([name,tag,detail,address,detailAf])=>{const member=name==="Checkmate Coffee Café"?(()=>{const parent=members.find(m=>m.name==="Aberdeen Self Catering");return parent?{...parent,links:[["Checkmate Café website","https://www.aberdeenselfcatering.co.za/checkmate-coffee-cafe/"],["WhatsApp: 082 799 0788","https://wa.me/27827990788"],["Email","mailto:info@aberdeenselfcatering.co.za"],["Call: 082 799 0788","tel:+27827990788"]]}:null;})():members.find(m=>m.name===name&&m.categories.includes("Eat & Drink"));return <article className="businessCard" key={name}>
-       <VenuePhoto name={name}/>
+     {venues.map(([name,tag,detail,address,detailAf])=>{const member=name==="Checkmate Coffee Café"?(()=>{const parent=members.find(m=>m.name==="Aberdeen Self Catering");return parent?{...parent,links:[["Checkmate Café website","https://www.aberdeenselfcatering.co.za/checkmate-coffee-cafe/"],["WhatsApp: 082 799 0788","https://wa.me/27827990788"],["Email","mailto:info@aberdeenselfcatering.co.za"],["Call: 082 799 0788","tel:+27827990788"]]}:null;})():members.find(m=>m.name===name&&m.categories.includes("Eat & Drink"));return <article className="businessCard" key={name} id={member?.diningMedia?.anchor}>
+       <VenuePhoto name={name} image={member?.image}/>
        <div className="businessCardCopy">
          {member&&<span className="eyebrow">ATA member 2026</span>}
          <h2>{name}</h2>
@@ -26,6 +26,20 @@ export default function Eat() {
          <p>{detail.split("\n\n")[0]}</p>
          <p className="fine">{address}</p>
          {(detail.includes("\n\n")||detailAf)&&<details className="businessMore"><summary>More about this venue</summary>{detail.split("\n\n").slice(1).map((paragraph,i)=><p key={i}>{paragraph}</p>)}{detailAf&&<details lang="af"><summary>Lees in Afrikaans</summary>{detailAf.split("\n\n").map((paragraph,i)=><p key={i}>{paragraph}</p>)}</details>}</details>}
+         {member?.diningMedia&&<>
+           <div className="businessLinks" role="group" aria-label={name+" menus"}>
+             {member.diningMedia.menus.map(([label,url])=><a key={url} href={url}>{label} menu ↗</a>)}
+           </div>
+           <details className="businessMore">
+             <summary>Photos / Foto’s</summary>
+             <div className="photoLibraryGrid">
+               {member.diningMedia.photos.map(([caption,url])=><figure className="photoLibraryItem" key={url}>
+                 <a href={url} aria-label={"Open photograph: "+caption}><img src={url} alt={caption} loading="lazy" decoding="async"/></a>
+                 <figcaption>{caption}</figcaption>
+               </figure>)}
+             </div>
+           </details>
+         </>}
          {member&&<div className="businessLinks">{member.links.map(([label,url])=><a key={url} href={url} target={url.startsWith("http")?"_blank":undefined} rel="noopener noreferrer">{label} ↗</a>)}</div>}
        </div>
      </article>;})}

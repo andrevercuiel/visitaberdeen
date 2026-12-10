@@ -258,7 +258,67 @@
         "Email",
         "mailto:ursula.snydert@gmail.com"
       ]
-    ]
+    ],
+    "image": "/photos/aberdeen/karooh-kitchen/restaurant-entrance.webp",
+    "diningMedia": {
+      "anchor": "karooh-kitchen",
+      "menus": [
+        [
+          "Dinner & light meals",
+          "/photos/aberdeen/karooh-kitchen/dinner-light-meals.jpg"
+        ],
+        [
+          "Wood-fired pizzas",
+          "/photos/aberdeen/karooh-kitchen/wood-fired-pizza-menu.jpg"
+        ]
+      ],
+      "photos": [
+        [
+          "The dining room’s wall of plants",
+          "/photos/aberdeen/karooh-kitchen/interior-plant-wall.webp"
+        ],
+        [
+          "Decorative wall display near the restaurant entrance",
+          "/photos/aberdeen/karooh-kitchen/interior-wall-display.webp"
+        ],
+        [
+          "Shelves with greenery in the dining room",
+          "/photos/aberdeen/karooh-kitchen/interior-shelves.webp"
+        ],
+        [
+          "Wooden decorations on a dark interior wall",
+          "/photos/aberdeen/karooh-kitchen/interior-decor.webp"
+        ],
+        [
+          "Karooh Kitchen’s wood-fired pizza sign",
+          "/photos/aberdeen/karooh-kitchen/wood-fired-pizza-sign.webp"
+        ],
+        [
+          "Pizza mural at Karooh Kitchen",
+          "/photos/aberdeen/karooh-kitchen/pizza-mural.webp"
+        ],
+        [
+          "Karoo wildlife mural",
+          "/photos/aberdeen/karooh-kitchen/karoo-wildlife-mural.webp"
+        ],
+        [
+          "Sheep mural",
+          "/photos/aberdeen/karooh-kitchen/sheep-mural.webp"
+        ],
+        [
+          "Donkey mural",
+          "/photos/aberdeen/karooh-kitchen/donkey-mural.webp"
+        ],
+        [
+          "Karoo road mural",
+          "/photos/aberdeen/karooh-kitchen/karoo-road-mural.webp"
+        ],
+        [
+          "Windmill mural",
+          "/photos/aberdeen/karooh-kitchen/windmill-mural.webp"
+        ]
+      ]
+    }
   },
   {
     "name": "Local Guide & Photography",
